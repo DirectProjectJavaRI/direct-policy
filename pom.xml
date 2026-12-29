@@ -204,7 +204,8 @@
 	          </execution>
 	    </executions>	  	        
 	 </plugin>    
-	     <plugin>
+	     <!-- Signing is only needed for releases
+			<plugin>
              <groupId>org.apache.maven.plugins</groupId>
              <artifactId>maven-gpg-plugin</artifactId>
             <executions>
@@ -217,7 +218,8 @@
               </execution>
             </executions>
             <version>3.0.1</version>            
-        </plugin>	
+        </plugin>
+			-->	
         <plugin>
           <groupId>org.sonatype.central</groupId>
           <artifactId>central-publishing-maven-plugin</artifactId>
